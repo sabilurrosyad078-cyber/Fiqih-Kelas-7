@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belajar Wudhu: Asyik, Mudah, dan Menyenangkan - Fiqih Kelas VII MTs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-green: #0f766e;
+      --dark-green: #115e59;
+      --light-green: #ccfbf1;
+      --soft-green-bg: #f0fdfa;
+      --primary-blue: #0284c7;
+      --light-blue: #e0f2fe;
+      --gold-accent: #d97706;
+      --white: #ffffff;
+      --bg-page: #f4f9f8;
+      --text-dark: #1e293b;
+      --text-muted: #475569;
+      --danger: #dc2626;
+      --success: #16a34a;
+      --radius: 16px;
+      --shadow: 0 10px 25px -5px rgba(15, 118, 110, 0.12), 0 4px 10px -3px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      background-image: radial-gradient(#0f766e14 1.5px, transparent 1.5px), radial-gradient(#0284c714 1.5px, var(--bg-page) 1.5px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+      color: var(--text-dark);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .arabic {
+      font-family: 'Amiri', serif;
+      font-size: 1.45rem;
+      direction: rtl;
+      color: var(--dark-green);
+      line-height: 2;
+    }
+
+    /* Header & Navigasi */
+    header {
+      background: linear-gradient(135deg, var(--primary-green), var(--primary-blue));
+      color: var(--white);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .nav-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover, .nav-btn.active {
+      background: var(--white);
+      color: var(--primary-green);
+    }
+
+    /* Container Utama */
+    .container {
+      max-width: 1000px;
+      margin: 24px auto;
+      padding: 0 16px 60px;
+    }
+
+    .screen {
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      border-top: 5px solid var(--primary-green);
+    }
+
+    h1, h2, h3 {
+      color: var(--dark-green);
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .badge-green { background: var(--light-green); color: var(--dark-green); }
+    .badge-blue { background: var(--light-blue); color: var(--primary-blue); }
+    .badge-gold { background: #fef3c7; color: var(--gold-accent); }
+
+    /* Halaman Pembuka (Hero) */
+    .hero {
+      text-align: center;
+      padding: 36px 24px;
+      background: linear-gradient(180deg, #ffffff 0%, #f0fdfa 100%);
+      border-top: 6px solid var(--primary-blue);
+    }
+
+    .hero-title {
+      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+      font-weight: 800;
+      color: var(--dark-green);
+      margin: 10px 0;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 20px;
+      font-size: 1.05rem;
+    }
+
+    .hero-svg-box {
+      max-width: 240px;
+      margin: 10px auto 20px;
+      animation: floatAnim 3s ease-in-out infinite;
+    }
+
+    @keyframes floatAnim {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary-green), var(--primary-blue));
+      color: var(--white);
+      border: none;
+      padding: 14px 32px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(15, 118, 110, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(15, 118, 110, 0.4);
+    }
+
+    .btn-secondary {
+      background: var(--light-blue);
+      color: var(--primary-blue);
+      border: 1px solid #bae6fd;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover {
+      background: #bae6fd;
+    }
+
+    /* Menu Utama Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .menu-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border-left: 6px solid var(--primary-green);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .menu-card:nth-child(even) {
+      border-left-color: var(--primary-blue);
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      background: var(--soft-green-bg);
+    }
+
+    .menu-icon {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    /* Tujuan Pembelajaran */
+    .goal-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .goal-list li {
+      background: var(--soft-green-bg);
+      padding: 14px 18px;
+      border-radius: 12px;
+      border-left: 4px solid var(--primary-green);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+    }
+
+    /* Tab Materi Pembelajaran */
+    .tab-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      background: #e2e8f0;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      color: var(--text-dark);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary-green);
+      color: var(--white);
+    }
+
+    .materi-panel {
+      display: none;
+    }
+
+    .materi-panel.active {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .dalil-box {
+      background: #f0f9ff;
+      border: 1px dashed var(--primary-blue);
+      padding: 16px;
+      border-radius: 12px;
+      margin: 12px 0;
+    }
+
+    .ikhtilaf-box {
+      background: #fffbeb;
+      border-left: 4px solid var(--gold-accent);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin-top: 14px;
+      font-size: 0.94rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .info-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 14px;
+      border-radius: 12px;
+    }
+
+    /* Animasi Tata Cara Wudhu */
+    .step-viewer {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 24px;
+      align-items: center;
+      background: var(--soft-green-bg);
+      padding: 24px;
+      border-radius: var(--radius);
+      border: 2px solid var(--light-green);
+    }
+
+    @media (max-width: 720px) {
+      .step-viewer {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step-visual {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .water-drop {
+      animation: drip 1.5s infinite ease-in;
+    }
+
+    @keyframes drip {
+      0% { transform: translateY(-6px); opacity: 0.2; }
+      50% { opacity: 1; }
+      100% { transform: translateY(12px); opacity: 0; }
+    }
+
+    .step-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 18px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .step-dots {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      color: var(--text-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background: var(--primary-green);
+      color: var(--white);
+      transform: scale(1.1);
+    }
+
+    /* Video Embed */
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 14px;
+      background: #0f172a;
+      margin: 16px 0;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    input[type="text"], textarea, select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary-blue);
+    }
+
+    /* Game Edukasi */
+    .game-selector {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .game-card-btn {
+      padding: 14px;
+      border-radius: 12px;
+      border: 2px solid #e2e8f0;
+      background: var(--white);
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: 0.2s;
+    }
+
+    .game-card-btn.active, .game-card-btn:hover {
+      border-color: var(--primary-blue);
+      background: var(--light-blue);
+      color: var(--primary-blue);
+    }
+
+    .sort-pool, .sort-target {
+      min-height: 70px;
+      padding: 12px;
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0;
+    }
+
+    .sort-pool {
+      background: #f1f5f9;
+      border: 2px dashed #94a3b8;
+    }
+
+    .sort-target {
+      background: var(--soft-green-bg);
+      border: 2px solid var(--primary-green);
+    }
+
+    .chip {
+      background: var(--white);
+      border: 1.5px solid var(--primary-green);
+      color: var(--dark-green);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: 0.15s;
+    }
+
+    .chip:hover {
+      background: var(--light-green);
+    }
+
+    .pic-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .pic-option {
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--white);
+      transition: 0.2s;
+    }
+
+    .pic-option:hover {
+      border-color: var(--primary-blue);
+      transform: translateY(-3px);
+    }
+
+    /* Kuis Evaluasi */
+    .quiz-option {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      margin: 8px 0;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      background: var(--white);
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      border-color: var(--primary-blue);
+      background: #f0f9ff;
+    }
+
+    .quiz-option.correct {
+      border-color: var(--success);
+      background: #dcfce7;
+      color: #14532d;
+    }
+
+    .quiz-option.wrong {
+      border-color: var(--danger);
+      background: #fee2e2;
+      color: #7f1d1d;
+    }
+
+    .feedback-box {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      display: none;
+    }
+
+    .score-circle {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-green), var(--primary-blue));
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 16px auto;
+      font-size: 2.2rem;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+
+    .top-bar-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span>🕌</span>
+    <span>FIQIH MTs KELAS VII • MATERI WUDHU</span>
+  </div>
+  <nav class="nav-pills" id="topNav" style="display:none;">
+    <button class="nav-btn" onclick="showScreen('menu')">🏠 Menu Utama</button>
+    <button class="nav-btn" onclick="showScreen('tujuan')">🎯 Tujuan</button>
+    <button class="nav-btn" onclick="showScreen('materi')">📖 Materi</button>
+    <button class="nav-btn" onclick="showScreen('animasi')">🚿 Tata Cara</button>
+    <button class="nav-btn" onclick="showScreen('video')">🎬 Video</button>
+    <button class="nav-btn" onclick="showScreen('game')">🎮 Game</button>
+    <button class="nav-btn" onclick="showScreen('kuis')">📝 Kuis</button>
+    <button class="nav-btn" onclick="showScreen('refleksi')">💭 Refleksi</button>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- 1. HALAMAN PEMBUKA -->
+  <section id="screen-intro" class="screen active">
+    <div class="card hero">
+      <span class="badge badge-green">MATA PELAJARAN FIQIH • MTs KELAS VII (FASE D)</span>
+      <h1 class="hero-title">BELAJAR WUDHU:<br>ASYIK, MUDAH, DAN MENYENANGKAN</h1>
+      <p class="hero-subtitle">
+        Media pembelajaran interaktif untuk memahami ketentuan syariat, rukun, sunnah, pembatal, hingga praktik wudhu yang benar sesuai tuntunan Rasulullah ﷺ.
+      </p>
+
+      <!-- Ilustrasi Anak Muslim Belajar Wudhu (SVG Edukatif) -->
+      <div class="hero-svg-box">
+        <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="120" cy="110" r="95" fill="#ccfbf1"/>
+          <path d="M50 175 Q120 155 190 175 L190 200 L50 200 Z" fill="#0284c7" opacity="0.25"/>
+          <!-- Badan & Baju Koko -->
+          <path d="M72 195 C72 150, 168 150, 168 195 Z" fill="#0f766e"/>
+          <rect x="114" y="152" width="12" height="35" rx="4" fill="#ffffff"/>
+          <!-- Kepala -->
+          <circle cx="120" cy="105" r="42" fill="#fde68a"/>
+          <!-- Peci Putih -->
+          <path d="M78 92 C78 60, 162 60, 162 92 Z" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+          <!-- Wajah Tersenyum -->
+          <circle cx="105" cy="105" r="4" fill="#1e293b"/>
+          <circle cx="135" cy="105" r="4" fill="#1e293b"/>
+          <path d="M108 122 Q120 133 132 122" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <!-- Tangan & Tetesan Air Wudhu -->
+          <ellipse cx="88" cy="158" rx="16" ry="10" fill="#fde68a"/>
+          <ellipse cx="152" cy="158" rx="16" ry="10" fill="#fde68a"/>
+          <path class="water-drop" d="M65 120 Q72 135 65 142 Q58 135 65 120 Z" fill="#0284c7"/>
+          <path class="water-drop" d="M175 115 Q182 130 175 137 Q168 130 175 115 Z" fill="#0284c7"/>
+          <path class="water-drop" d="M120 165 Q126 178 120 184 Q114 178 120 165 Z" fill="#38bdf8"/>
+        </svg>
+      </div>
+
+      <button class="btn-primary" onclick="startApp()">
+        <span>🚀 MULAI BELAJAR</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 2. MENU UTAMA -->
+  <section id="screen-menu" class="screen">
+    <div class="card">
+      <span class="badge badge-blue">BERANDA MEDIA PEMBELAJARAN</span>
+      <h2>Pilih Menu Belajar Kamu</h2>
+      <p style="color:var(--text-muted)">Ikuti urutan belajar dari Tujuan hingga Refleksi agar pemahamanmu maksimal!</p>
+
+      <div class="menu-grid">
+        <div class="menu-card" onclick="showScreen('tujuan')">
+          <div>
+            <div class="menu-icon">🎯</div>
+            <h3>1. Tujuan Pembelajaran</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">Target kompetensi dan capaian belajar materi wudhu.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('materi')">
+          <div>
+            <div class="menu-icon">📖</div>
+            <h3>2. Materi Pembelajaran</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">Pengertian, dalil, syarat, rukun, sunnah, dan pembatal wudhu.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('animasi')">
+          <div>
+            <div class="menu-icon">🚿</div>
+            <h3>3. Animasi Tata Cara</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">Simulasi 10 langkah berurutan lengkap dengan rukun & sunnahnya.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('video')">
+          <div>
+            <div class="menu-icon">🎬</div>
+            <h3>4. Video Pembelajaran</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">Tonton praktik wudhu langsung (tautan dapat diatur guru).</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('game')">
+          <div>
+            <div class="menu-icon">🎮</div>
+            <h3>5. Game Edukasi</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">4 permainan seru: Susun Rukun, Pilih Gambar, Tebak Batal, Benar/Salah.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('kuis')">
+          <div>
+            <div class="menu-icon">📝</div>
+            <h3>6. Kuis Evaluasi</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">10 soal pilihan ganda dengan skor otomatis & rekap nilai guru.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" onclick="showScreen('refleksi')">
+          <div>
+            <div class="menu-icon">💭</div>
+            <h3>7. Refleksi & LKPD</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted)">Perenungan belajar serta akses ringkasan materi & LKPD Google Docs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MENU TUJUAN PEMBELAJARAN -->
+  <section id="screen-tujuan" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-green">CAPAIAN PEMBELAJARAN: PESERTA DIDIK MEMAHAMI MATERI WUDHU</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>🎯 Tujuan Pembelajaran</h2>
+      <p style="margin-bottom:16px">Setelah mempelajari media pembelajaran ini, peserta didik kelas VII MTs diharapkan mampu:</p>
+      <ul class="goal-list">
+        <li><span>1️⃣</span> Menjelaskan pengertian wudhu secara bahasa dan istilah dengan benar.</li>
+        <li><span>2️⃣</span> Memahami hukum dan dalil naqli (Al-Qur'an dan Hadis) tentang perintah wudhu.</li>
+        <li><span>3️⃣</span> Mengidentifikasi syarat-syarat dan rukun-rukun wudhu secara tepat.</li>
+        <li><span>4️⃣</span> Mengetahui sunnah-sunnah wudhu untuk menyempurnakan ibadah.</li>
+        <li><span>5️⃣</span> Memahami hal-hal yang membatalkan wudhu dalam kehidupan sehari-hari.</li>
+        <li><span>6️⃣</span> Menjelaskan dan mempraktikkan tata cara wudhu yang benar secara berurutan (tertib).</li>
+      </ul>
+      <div style="margin-top:20px;text-align:right">
+        <button class="btn-primary" onclick="showScreen('materi')">Lanjut ke Materi 📖 ➡</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. MATERI PEMBELAJARAN -->
+  <section id="screen-materi" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-blue">RINGKASAN MATERI FIQIH KELAS VII</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>📖 Materi Pembelajaran Wudhu</h2>
+
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="openMateriTab(0, this)">1. Pengertian & Dalil</button>
+        <button class="tab-btn" onclick="openMateriTab(1, this)">2. Syarat & Rukun</button>
+        <button class="tab-btn" onclick="openMateriTab(2, this)">3. Sunnah Wudhu</button>
+        <button class="tab-btn" onclick="openMateriTab(3, this)">4. Pembatal Wudhu</button>
+        <button class="tab-btn" onclick="openMateriTab(4, this)">5. Urutan Tata Cara</button>
+      </div>
+
+      <!-- Tab 0: Pengertian & Dalil -->
+      <div class="materi-panel active" id="materi-0">
+        <h3>A. Pengertian Wudhu</h3>
+        <p><strong>Secara Bahasa (Etimologi):</strong> Berasal dari kata <em>al-wadha'ah</em> (الْوَضَاءَةُ) yang berarti bersih, indah, dan bercahaya.</p>
+        <p style="margin-top:8px"><strong>Secara Istilah (Terminologi Fiqih):</strong> Menggunakan air yang suci lagi menyucikan (<em>air mutlak</em>) untuk membasuh dan mengusap anggota badan tertentu (wajah, kedua tangan, kepala, dan kedua kaki) dengan niat beribadah kepada Allah Swt. guna menghilangkan hadas kecil.</p>
+
+        <h3 style="margin-top:18px">B. Dasar Hukum dan Dalil Wudhu</h3>
+        <p>Hukum berwudhu adalah <strong>wajib (fardhu)</strong> ketika hendak melaksanakan shalat, thawaf di Ka'bah, dan menyentuh mushaf Al-Qur'an. Hukumnya menjadi <strong>sunnah</strong> saat hendak tidur, membaca Al-Qur'an tanpa menyentuh mushaf, atau memperbarui wudhu.</p>
+
+        <div class="dalil-box">
+          <strong>1. Dalil Al-Qur'an (QS. Al-Ma'idah [5]: 6):</strong>
+          <p class="arabic">يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا قُمْتُمْ اِلَى الصَّلٰوةِ فَاغْسِلُوْا وُجُوْهَكُمْ وَاَيْدِيَكُمْ اِلَى الْمَرَافِقِ وَامْسَحُوْا بِرُءُوْسِكُمْ وَاَرْجُلَكُمْ اِلَى الْكَعْبَيْنِ</p>
+          <p style="font-size:0.92rem;font-style:italic">"Wahai orang-orang yang beriman, apabila kamu hendak melaksanakan shalat, maka basuhlah wajahmu dan tanganmu sampai ke siku, dan sapulah kepalamu dan (basuh) kedua kakimu sampai ke kedua mata kaki..."</p>
+        </div>
+
+        <div class="dalil-box">
+          <strong>2. Dalil Hadis (HR. Bukhari dan Muslim):</strong>
+          <p class="arabic">لَا يَقْبَلُ اللَّهُ صَلَاةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ</p>
+          <p style="font-size:0.92rem;font-style:italic">"Allah tidak menerima shalat salah seorang di antara kalian apabila ia berhadas sehingga ia berwudhu."</p>
+        </div>
+      </div>
+
+      <!-- Tab 1: Syarat & Rukun -->
+      <div class="materi-panel" id="materi-1">
+        <h3>A. Syarat-Syarat Wudhu</h3>
+        <p>Syarat adalah hal yang harus dipenuhi sebelum dan selama wudhu agar wudhunya sah:</p>
+        <div class="info-grid">
+          <div class="info-item">✅ <strong>Beragama Islam</strong></div>
+          <div class="info-item">✅ <strong>Tamyiz</strong> (sudah dapat membedakan baik dan buruk)</div>
+          <div class="info-item">✅ <strong>Tidak berhadas besar</strong> (junub, haid, nifas)</div>
+          <div class="info-item">✅ <strong>Menggunakan air suci menyucikan</strong> (air mutlak)</div>
+          <div class="info-item">✅ <strong>Tidak ada penghalang sampainya air ke kulit</strong> (seperti cat, kuteks, getah, lem)</div>
+          <div class="info-item">✅ <strong>Mengetahui mana yang fardhu dan sunnah</strong></div>
+        </div>
+
+        <h3 style="margin-top:20px">B. Rukun Wudhu (6 Perkara Wajib)</h3>
+        <p>Rukun adalah bagian pokok wudhu. Jika salah satu ditinggalkan, <strong>wudhu tidak sah</strong>:</p>
+        <ol style="margin-left:20px;margin-top:10px;display:grid;gap:8px">
+          <li><strong>Niat:</strong> Menyengaja berwudhu karena Allah Swt. bersamaan saat membasuh wajah (<em>Nawaitul wudhuu-a liraf'il hadatsil ashghari fardhal lillaahi ta'aalaa</em>).</li>
+          <li><strong>Membasuh seluruh wajah:</strong> Batas atas tempat tumbuhnya rambut kepala hingga bawah dagu, dan dari telinga kanan hingga telinga kiri.</li>
+          <li><strong>Membasuh kedua tangan sampai siku:</strong> Siku wajib ikut terbasuh.</li>
+          <li><strong>Mengusap sebagian kepala:</strong> Cukup sebagian rambut/kulit kepala (Mazhab Syafi'i) atau seluruh kepala (Mazhab Maliki & Hanbali).</li>
+          <li><strong>Membasuh kedua kaki sampai kedua mata kaki:</strong> Mata kaki wajib ikut terbasuh.</li>
+          <li><strong>Tertib:</strong> Melaksanakan rukun-rukun di atas secara berurutan tanpa dibolak-balik.</li>
+        </ol>
+      </div>
+
+      <!-- Tab 2: Sunnah Wudhu -->
+      <div class="materi-panel" id="materi-2">
+        <h3>Sunnah-Sunnah Wudhu</h3>
+        <p>Amalan yang sangat dianjurkan untuk menambah pahala dan kesempurnaan wudhu (jika tertinggal, wudhu tetap sah):</p>
+        <div class="info-grid">
+          <div class="info-item">🌟 Membaca <strong>Basmalah</strong> di awal wudhu</div>
+          <div class="info-item">🌟 Membasuh <strong>kedua telapak tangan</strong> hingga pergelangan</div>
+          <div class="info-item">🌟 <strong>Bersiwak</strong> atau menggosok gigi</div>
+          <div class="info-item">🌟 <strong>Berkumur-kumur</strong> (<em>madhmadhah</em>)</div>
+          <div class="info-item">🌟 <strong>Menghirup air ke hidung</strong> (<em>istinsyaq</em>) & mengeluarkannya (<em>istintsar</em>)</div>
+          <div class="info-item">🌟 Mendahulukan anggota tubuh <strong>sebelah kanan</strong></div>
+          <div class="info-item">🌟 Membasuh/mengusap setiap anggota sebanyak <strong>3 kali</strong></div>
+          <div class="info-item">🌟 <strong>Mengusap kedua telinga</strong> luar dan dalam</div>
+          <div class="info-item">🌟 Menyela-nyela jari tangan dan jari kaki</div>
+          <div class="info-item">🌟 <strong>Muwalat</strong> (berkesinambungan tanpa jeda lama)</div>
+          <div class="info-item">🌟 Menghadap kiblat dan tidak boros air</div>
+          <div class="info-item">🌟 Membaca <strong>doa setelah selesai wudhu</strong></div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Pembatal Wudhu -->
+      <div class="materi-panel" id="materi-3">
+        <h3>Hal-Hal yang Membatalkan Wudhu</h3>
+        <ol style="margin-left:20px;margin-top:10px;display:grid;gap:10px">
+          <li><strong>Keluarnya sesuatu dari dua jalan (qubul dan dubur):</strong> Seperti buang air kecil, buang air besar, atau keluar angin (kentut).</li>
+          <li><strong>Hilang akal:</strong> Karena tidur nyenyak, pingsan, mabuk, atau gila. <em>(Catatan: Tidur dalam posisi duduk yang tetap/mantap pantatnya di lantai tidak membatalkan wudhu menurut Mazhab Syafi'i).</em></li>
+          <li><strong>Menyentuh kemaluan manusia dengan telapak tangan bagian dalam</strong> tanpa penghalang (kain).</li>
+          <li><strong>Bersentuhan kulit antara laki-laki dan perempuan yang bukan mahram</strong> tanpa penghalang.</li>
+        </ol>
+
+        <div class="ikhtilaf-box">
+          <strong>💡 Wawasan Perbedaan Pendapat Fiqih (Ikhtilaf Ulama):</strong>
+          <ul style="margin-left:18px;margin-top:6px">
+            <li><strong>Bersentuhan kulit lawan jenis non-mahram:</strong> Menurut <em>Mazhab Syafi'i</em> langsung membatalkan wudhu meski tanpa syahwat. Menurut <em>Mazhab Hanafi</em> tidak membatalkan wudhu, sedangkan menurut <em>Mazhab Maliki & Hanbali</em> batal hanya jika disertai syahwat.</li>
+            <li><strong>Makan daging unta:</strong> Menurut <em>Mazhab Hanbali</em> membatalkan wudhu berdasarkan hadis sahih, sedangkan mayoritas ulama (Syafi'i, Maliki, Hanafi) memandangnya tidak membatalkan wudhu (sunnah berwudhu saja).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 4: Urutan Tata Cara -->
+      <div class="materi-panel" id="materi-4">
+        <h3>Ringkasan Urutan Tata Cara Wudhu yang Benar</h3>
+        <p>Perhatikan label <span class="badge badge-green">RUKUN (WAJIB)</span> dan <span class="badge badge-blue">SUNNAH</span> berikut:</p>
+        <ol style="margin-left:20px;margin-top:10px;display:grid;gap:8px">
+          <li>Membaca Basmalah sambil mencuci kedua telapak tangan 3x <span class="badge badge-blue">Sunnah</span></li>
+          <li>Berkumur-kumur 3x <span class="badge badge-blue">Sunnah</span></li>
+          <li>Membersihkan lubang hidung (istinsyaq & istintsar) 3x <span class="badge badge-blue">Sunnah</span></li>
+          <li><strong>Membaca Niat bersamaan membasuh seluruh wajah 3x</strong> <span class="badge badge-green">Rukun (Basuhan ke-1)</span></li>
+          <li><strong>Membasuh kedua tangan sampai siku 3x (dahulukan kanan)</strong> <span class="badge badge-green">Rukun (Basuhan ke-1)</span></li>
+          <li><strong>Mengusap sebagian/seluruh kepala 3x</strong> <span class="badge badge-green">Rukun (Usapan ke-1)</span></li>
+          <li>Mengusap kedua telinga luar dan dalam 3x <span class="badge badge-blue">Sunnah</span></li>
+          <li><strong>Membasuh kedua kaki sampai mata kaki 3x (dahulukan kanan)</strong> <span class="badge badge-green">Rukun (Basuhan ke-1)</span></li>
+          <li><strong>Tertib (berurutan)</strong> <span class="badge badge-green">Rukun</span> & Membaca Doa Setelah Wudhu <span class="badge badge-blue">Sunnah</span></li>
+        </ol>
+      </div>
+
+      <div style="margin-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+        <a id="docMateriLink" href="https://docs.google.com" target="_blank" class="btn-secondary">📄 Buka Materi Lengkap (Google Docs)</a>
+        <button class="btn-primary" onclick="showScreen('animasi')">Lihat Animasi Tata Cara 🚿 ➡</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FITUR ANIMASI TATA CARA WUDHU -->
+  <section id="screen-animasi" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-green">SIMULASI INTERAKTIF 10 LANGKAH WUDHU</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>🚿 Animasi Tata Cara Wudhu Berurutan</h2>
+      <p style="margin-bottom:16px">Klik tombol <strong>Berikutnya</strong> atau nomor langkah untuk melihat ilustrasi dan status hukum setiap gerakan.</p>
+
+      <div class="step-viewer">
+        <div class="step-visual" id="stepSvgContainer">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+        <div>
+          <div id="stepBadges"></div>
+          <h3 id="stepTitle" style="font-size:1.35rem;margin-top:6px"></h3>
+          <p id="stepDesc" style="margin:10px 0"></p>
+          <div id="stepExtra" style="background:#fff;padding:12px;border-radius:10px;border:1px solid #cbd5e1;font-size:0.9rem"></div>
+        </div>
+      </div>
+
+      <div class="step-controls">
+        <button class="btn-secondary" id="prevStepBtn" onclick="changeStep(-1)">⬅ Sebelumnya</button>
+        <div class="step-dots" id="stepDots"></div>
+        <button class="btn-primary" id="nextStepBtn" onclick="changeStep(1)">Berikutnya ➡</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. VIDEO PEMBELAJARAN -->
+  <section id="screen-video" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-blue">AUDIO VISUAL PRAKTIK WUDHU</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>🎬 Video Pembelajaran Tata Cara Wudhu</h2>
+      <p>Amati gerakan wudhu dalam video berikut, lalu cocokkan dengan rukun dan sunnah yang telah kamu pelajari.</p>
+
+      <div class="video-wrapper">
+        <iframe id="youtubeFrame" src="https://www.youtube.com/embed/y3C4n3i2r9Q" title="Video Tata Cara Wudhu" allowfullscreen></iframe>
+      </div>
+
+      <div style="background:#f8fafc;padding:16px;border-radius:12px;border:1px solid #e2e8f0;margin-top:14px">
+        <strong>👩‍🏫 Pengaturan Guru (Ganti Tautan Video YouTube):</strong>
+        <p style="font-size:0.85rem;color:var(--text-muted)">Tempelkan link YouTube (contoh: <code>https://www.youtube.com/watch?v=...</code> atau <code>https://youtu.be/...</code>) untuk mengganti video di atas.</p>
+        <div class="input-group">
+          <input type="text" id="ytUrlInput" placeholder="Masukkan URL video YouTube baru..." style="flex:1">
+          <button class="btn-secondary" onclick="updateYoutubeVideo()">Terapkan Video</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. GAME EDUKASI -->
+  <section id="screen-game" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-gold">BELAJAR SAMBIL BERMAIN</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>🎮 Game Edukasi Fiqih Wudhu</h2>
+
+      <div class="game-selector">
+        <button class="game-card-btn active" onclick="switchGame(1, this)">1️⃣ Susun Urutan Rukun</button>
+        <button class="game-card-btn" onclick="switchGame(2, this)">2️⃣ Pilih Gambar Gerakan</button>
+        <button class="game-card-btn" onclick="switchGame(3, this)">3️⃣ Tebak Batal / Tidak</button>
+        <button class="game-card-btn" onclick="switchGame(4, this)">4️⃣ Benar atau Salah</button>
+      </div>
+
+      <div id="gameArea"></div>
+    </div>
+  </section>
+
+  <!-- 8. KUIS EVALUASI -->
+  <section id="screen-kuis" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-green">EVALUASI PEMAHAMAN (10 SOAL)</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>📝 Kuis Evaluasi Materi Wudhu</h2>
+
+      <!-- Form Identitas Siswa -->
+      <div id="quizStartBox">
+        <p style="margin-bottom:14px">Masukkan identitasmu terlebih dahulu agar nilaimu tercatat otomatis untuk Bapak/Ibu Guru.</p>
+        <div style="display:grid;gap:12px;max-width:480px;margin-bottom:18px">
+          <div>
+            <label style="font-weight:700;font-size:0.9rem">Nama Lengkap Peserta Didik:</label>
+            <input type="text" id="studentName" placeholder="Contoh: Ahmad Fauzan">
+          </div>
+          <div>
+            <label style="font-weight:700;font-size:0.9rem">Kelas:</label>
+            <input type="text" id="studentClass" value="VII MTs" placeholder="Contoh: VII-A">
+          </div>
+        </div>
+        <button class="btn-primary" onclick="startQuiz()">Mulai Mengerjakan Kuis ▶</button>
+      </div>
+
+      <!-- Area Soal Kuis -->
+      <div id="quizPlayBox" style="display:none">
+        <div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:10px;color:var(--primary-blue)">
+          <span id="quizProgress">Soal 1 dari 10</span>
+          <span id="quizLiveScore">Skor Sementara: 0</span>
+        </div>
+        <div style="background:#f8fafc;padding:20px;border-radius:14px;border:1px solid #e2e8f0">
+          <h3 id="quizQuestionText" style="color:var(--text-dark);margin-bottom:14px"></h3>
+          <div id="quizOptionsContainer"></div>
+          <div id="quizFeedback" class="feedback-box"></div>
+        </div>
+        <div style="margin-top:16px;text-align:right">
+          <button class="btn-primary" id="nextQuizBtn" style="display:none" onclick="nextQuizQuestion()">Soal Berikutnya ➡</button>
+        </div>
+      </div>
+
+      <!-- Hasil Akhir Kuis -->
+      <div id="quizResultBox" style="display:none;text-align:center">
+        <h3>🎉 Selamat, Kamu Telah Menyelesaikan Kuis!</h3>
+        <p id="resultStudentInfo" style="font-weight:600;color:var(--text-muted)"></p>
+        <div class="score-circle">
+          <span id="finalScoreNumber">100</span>
+          <span style="font-size:0.75rem;font-weight:600">NILAI AKHIR</span>
+        </div>
+        <p id="scorePredicate" style="font-weight:700;font-size:1.1rem;margin-bottom:12px"></p>
+        <p id="sheetsSyncStatus" style="font-size:0.9rem;padding:10px;border-radius:10px;background:#f0f9ff;max-width:500px;margin:0 auto 18px"></p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <button class="btn-secondary" onclick="resetQuiz()">🔄 Ulangi Kuis</button>
+          <button class="btn-primary" onclick="showScreen('refleksi')">Lanjut ke Refleksi 💭 ➡</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. REFLEKSI PEMBELAJARAN & TAUTAN GOOGLE DOCS -->
+  <section id="screen-refleksi" class="screen">
+    <div class="card">
+      <div class="top-bar-actions">
+        <span class="badge badge-blue">PENUTUP & LEMBAR KERJA</span>
+        <button class="btn-secondary" onclick="showScreen('menu')">⬅ Kembali ke Menu Utama</button>
+      </div>
+      <h2>💭 Refleksi Pembelajaran</h2>
+      <p style="margin-bottom:16px">Renungkan pengalaman belajarmu hari ini dan tuliskan jawabanmu di bawah ini:</p>
+
+      <div style="display:grid;gap:16px">
+        <div>
+          <label style="font-weight:700">1. Apa yang sudah kamu pahami tentang wudhu?</label>
+          <textarea id="ref1" rows="2" placeholder="Tuliskan pemahaman barumu di sini..."></textarea>
+        </div>
+        <div>
+          <label style="font-weight:700">2. Mengapa kita harus berwudhu sebelum melaksanakan salat?</label>
+          <textarea id="ref2" rows="2" placeholder="Tuliskan alasan syariat dan hikmahnya..."></textarea>
+        </div>
+        <div>
+          <label style="font-weight:700">3. Bagian materi apa yang masih belum kamu pahami?</label>
+          <textarea id="ref3" rows="2" placeholder="Tuliskan bagian yang ingin kamu tanyakan kepada guru..."></textarea>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <button class="btn-primary" onclick="saveReflection()">💾 Simpan & Kirim Refleksi</button>
+        <span id="refStatus" style="font-weight:600;color:var(--success)"></span>
+      </div>
+
+      <hr style="margin:26px 0;border:0;border-top:1px solid #e2e8f0">
+
+      <h3>📚 Akses Bahan Ajar & LKPD (Google Docs)</h3>
+      <p style="font-size:0.92rem;color:var(--text-muted);margin-bottom:12px">Unduh atau kerjakan Lembar Kerja Peserta Didik (LKPD) dan bahan bacaan tambahan melalui Google Docs:</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a id="linkDocsMateri" href="https://docs.google.com/document/u/0/" target="_blank" class="btn-secondary">📘 Buka Bahan Ajar Wudhu (Google Docs)</a>
+        <a id="linkDocsLkpd" href="https://docs.google.com/document/u/0/" target="_blank" class="btn-secondary">📝 Buka LKPD Praktik Wudhu (Google Docs)</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  /* ==========================================================================
+     KONFIGURASI GURU (GANTI URL DI BAWAH INI SESUAI AKUN GOOGLE ANDA)
+     ========================================================================== */
+  const CONFIG = {
+    // Tempel URL Web App dari Google Apps Script di sini:
+    APPS_SCRIPT_URL: "PASTE_URL_WEB_APP_GOOGLE_APPS_SCRIPT_DI_SINI",
+    // Tempel URL Google Docs Materi Pembelajaran:
+    GOOGLE_DOCS_MATERI_URL: "https://docs.google.com/document/d/GANTI_ID_DOCS_MATERI/edit",
+    // Tempel URL Google Docs LKPD Peserta Didik:
+    GOOGLE_DOCS_LKPD_URL: "https://docs.google.com/document/d/GANTI_ID_DOCS_LKPD/edit"
+  };
+
+  // Terapkan tautan Google Docs saat halaman dimuat
+  window.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("docMateriLink").href = CONFIG.GOOGLE_DOCS_MATERI_URL;
+    document.getElementById("linkDocsMateri").href = CONFIG.GOOGLE_DOCS_MATERI_URL;
+    document.getElementById("linkDocsLkpd").href = CONFIG.GOOGLE_DOCS_LKPD_URL;
+    renderWudhuStep(0);
+    switchGame(1, document.querySelector(".game-card-btn"));
+  });
+
+  /* ==========================================================================
+     NAVIGASI LAYAR
+     ========================================================================== */
+  function startApp() {
+    document.getElementById("topNav").style.display = "flex";
+    showScreen("menu");
+  }
+
+  function showScreen(screenId) {
+    document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+    document.getElementById("screen-" + screenId).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function openMateriTab(index, btn) {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".materi-panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("materi-" + index).classList.add("active");
+  }
+
+  /* ==========================================================================
+     DATA & ANIMASI 10 LANGKAH TATA CARA WUDHU
+     ========================================================================== */
+  const wudhuSteps = [
+    {
+      title: "1. Membaca Basmalah",
+      type: "SUNNAH",
+      desc: "Memulai wudhu dengan membaca 'Bismillaahirrahmaanirrahiim' sambil menghadap kiblat dan menyalakan keran air secukupnya (tidak boros).",
+      extra: "Dalil: Rasulullah ﷺ bersabda, 'Tidak sempurna wudhu seseorang yang tidak menyebut nama Allah padanya.' (HR. Abu Dawud & Ibnu Majah).",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#e0f2fe"/><text x="90" y="75" text-anchor="middle" font-family="Amiri" font-size="24" fill="#0f766e">بِسْمِ اللَّهِ</text><text x="90" y="105" text-anchor="middle" font-size="13" font-weight="bold" fill="#0284c7">Niat & Mulai dengan Basmalah</text></svg>`
+    },
+    {
+      title: "2. Membasuh Kedua Telapak Tangan",
+      type: "SUNNAH",
+      desc: "Membasuh kedua telapak tangan hingga pergelangan sebanyak 3 kali, dimulai dari tangan kanan lalu tangan kiri, sambil menyela-nyela jari.",
+      extra: "Hikmah: Membersihkan telapak tangan sebelum digunakan untuk mengambil air yang akan dibasuhkan ke wajah.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#ccfbf1"/><rect x="52" y="55" width="28" height="50" rx="14" fill="#fde68a" stroke="#0f766e" stroke-width="2"/><rect x="100" y="55" width="28" height="50" rx="14" fill="#fde68a" stroke="#0f766e" stroke-width="2"/><path class="water-drop" d="M90 25 Q98 42 90 50 Q82 42 90 25 Z" fill="#0284c7"/><text x="90" y="132" text-anchor="middle" font-size="12" font-weight="bold" fill="#115e59">Basuh Telapak Tangan 3x</text></svg>`
+    },
+    {
+      title: "3. Berkumur-kumur (Madhmadhah)",
+      type: "SUNNAH",
+      desc: "Mengambil air dengan telapak tangan kanan, memasukkannya ke mulut, memutar-mutar air di dalam mulut untuk membersihkan sisa makanan, lalu membuangnya (3 kali).",
+      extra: "Catatan Puasa: Jika sedang berpuasa, berkumur secukupnya saja dan tidak berlebihan agar air tidak tertelan.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#e0f2fe"/><circle cx="90" cy="75" r="35" fill="#fde68a"/><ellipse cx="90" cy="88" rx="14" ry="8" fill="#38bdf8"/><circle cx="78" cy="68" r="3" fill="#1e293b"/><circle cx="102" cy="68" r="3" fill="#1e293b"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#0284c7">Berkumur-kumur 3x</text></svg>`
+    },
+    {
+      title: "4. Membersihkan Hidung (Istinsyaq)",
+      type: "SUNNAH",
+      desc: "Menghirup sedikit air ke dalam lubang hidung dengan tangan kanan (istinsyaq), lalu mengeluarkannya kembali dengan tangan kiri (istintsar) sebanyak 3 kali.",
+      extra: "Manfaat Kesehatan: Membersihkan debu, kotoran, dan kuman yang menempel di rongga hidung.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#ccfbf1"/><circle cx="90" cy="75" r="35" fill="#fde68a"/><path d="M90 68 L85 83 L95 83 Z" fill="#f59e0b"/><path class="water-drop" d="M85 92 Q85 104 80 108" stroke="#0284c7" stroke-width="3" fill="none"/><path class="water-drop" d="M95 92 Q95 104 100 108" stroke="#0284c7" stroke-width="3" fill="none"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#115e59">Istinsyaq & Istintsar 3x</text></svg>`
+    },
+    {
+      title: "5. Niat & Membasuh Seluruh Wajah",
+      type: "RUKUN (WAJIB)",
+      desc: "Membaca niat wudhu di dalam hati bersamaan saat air pertama kali menyentuh wajah. Basuh wajah secara merata dari batas tumbuh rambut dahi hingga dagu, dan telinga kanan ke kiri (3 kali).",
+      extra: "Status Hukum: Basuhan pertama adalah RUKUN WUDHU (wajib), sedangkan basuhan ke-2 dan ke-3 adalah SUNNAH.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#e0f2fe"/><circle cx="90" cy="75" r="38" fill="#fde68a" stroke="#0284c7" stroke-width="4" stroke-dasharray="6 3"/><circle cx="77" cy="68" r="3.5" fill="#1e293b"/><circle cx="103" cy="68" r="3.5" fill="#1e293b"/><path d="M80 86 Q90 94 100 86" stroke="#1e293b" stroke-width="2.5" fill="none"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f766e">Niat + Basuh Wajah (Rukun)</text></svg>`
+    },
+    {
+      title: "6. Membasuh Kedua Tangan Sampai Siku",
+      type: "RUKUN (WAJIB)",
+      desc: "Membasuh tangan kanan dari ujung jari hingga melewati siku sebanyak 3 kali, kemudian dilanjutkan tangan kiri dari ujung jari hingga melewati siku sebanyak 3 kali.",
+      extra: "Perhatian: Pastikan siku ikut terbasuh seluruhnya dan lepaskan jam tangan/gelang yang menghalangi air.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#ccfbf1"/><path d="M55 95 L95 95 L125 55" stroke="#fde68a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="95" cy="95" r="11" fill="none" stroke="#0284c7" stroke-width="3"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#115e59">Basuh Tangan Hingga Siku</text></svg>`
+    },
+    {
+      title: "7. Mengusap Sebagian Kepala",
+      type: "RUKUN (WAJIB)",
+      desc: "Membasahi kedua telapak tangan dengan air baru, lalu mengusap bagian kepala (dari dahi ke arah belakang lalu kembali ke depan) sebanyak 3 kali.",
+      extra: "Perbedaan Mazhab: Mazhab Syafi'i mewajibkan mengusap sebagian rambut/kulit kepala, sedangkan Mazhab Maliki & Hanbali mewajibkan seluruh kepala.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#e0f2fe"/><circle cx="90" cy="82" r="36" fill="#fde68a"/><path d="M54 78 C54 42, 126 42, 126 78 Z" fill="#1e293b"/><path d="M62 45 Q90 30 118 45" stroke="#0284c7" stroke-width="5" fill="none" stroke-linecap="round"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#0284c7">Usap Kepala (Rukun)</text></svg>`
+    },
+    {
+      title: "8. Mengusap Kedua Telinga",
+      type: "SUNNAH",
+      desc: "Mengusap daun telinga bagian dalam menggunakan jari telunjuk dan bagian luar menggunakan ibu jari secara bersamaan sebanyak 3 kali.",
+      extra: "Tips: Gunakan air baru yang bersih untuk mengusap kedua telinga agar lebih utama.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#ccfbf1"/><ellipse cx="90" cy="76" rx="26" ry="38" fill="#fde68a" stroke="#0f766e" stroke-width="3"/><path d="M88 55 Q102 76 88 97" stroke="#0284c7" stroke-width="3" fill="none"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#115e59">Usap Kedua Telinga 3x</text></svg>`
+    },
+    {
+      title: "9. Membasuh Kedua Kaki Sampai Mata Kaki",
+      type: "RUKUN (WAJIB)",
+      desc: "Membasuh kaki kanan mulai dari ujung jari hingga melewati kedua mata kaki sebanyak 3 kali sambil menyela-nyela jari dengan kelingking kiri, lalu kaki kiri 3 kali.",
+      extra: "Peringatan Hadis: Rasulullah ﷺ memperingatkan agar tumit dan mata kaki tidak tertinggal kering saat berwudhu.",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#e0f2fe"/><path d="M85 40 L85 95 L125 95 C132 95, 132 108, 122 108 L75 108 L75 40 Z" fill="#fde68a" stroke="#0f766e" stroke-width="2"/><circle cx="82" cy="92" r="6" fill="#0284c7"/><text x="90" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f766e">Basuh Kaki & Mata Kaki</text></svg>`
+    },
+    {
+      title: "10. Tertib & Membaca Doa Setelah Wudhu",
+      type: "RUKUN (TERTIB) & SUNNAH (DOA)",
+      desc: "Memastikan seluruh gerakan dilakukan secara berurutan (tertib), kemudian menghadap kiblat sambil mengangkat kedua tangan dan membaca doa setelah wudhu.",
+      extra: "Doa: 'Asyhadu allaa ilaaha illallaah wahdahu laa syariika lah, wa asyhadu anna Muhammadan 'abduhu wa rasuuluh. Allaahummaj'alnii minat-tawwaabiina waj'alnii minal-mutathahhiriin.'",
+      svg: `<svg viewBox="0 0 180 160" width="170"><circle cx="90" cy="80" r="68" fill="#ccfbf1"/><text x="90" y="72" text-anchor="middle" font-size="34">🤲</text><text x="90" y="106" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f766e">Tertib & Doa Sesudah Wudhu</text></svg>`
+    }
+  ];
+
+  let currentStep = 0;
+
+  function renderWudhuStep(idx) {
+    currentStep = idx;
+    const s = wudhuSteps[idx];
+    document.getElementById("stepSvgContainer").innerHTML = s.svg;
+    const isRukun = s.type.includes("RUKUN");
+    document.getElementById("stepBadges").innerHTML = `
+      <span class="badge ${isRukun ? 'badge-green' : 'badge-blue'}">${s.type}</span>
+      <span class="badge badge-gold">Langkah ${idx + 1} / ${wudhuSteps.length}</span>
+    `;
+    document.getElementById("stepTitle").textContent = s.title;
+    document.getElementById("stepDesc").textContent = s.desc;
+    document.getElementById("stepExtra").textContent = s.extra;
+
+    document.getElementById("prevStepBtn").disabled = idx === 0;
+    document.getElementById("nextStepBtn").textContent = idx === wudhuSteps.length - 1 ? "Selesai 🎉" : "Berikutnya ➡";
+
+    const dotsHtml = wudhuSteps.map((_, i) =>
+      `<div class="dot ${i === idx ? 'active' : ''}" onclick="renderWudhuStep(${i})">${i + 1}</div>`
+    ).join("");
+    document.getElementById("stepDots").innerHTML = dotsHtml;
+  }
+
+  function changeStep(delta) {
+    const next = currentStep + delta;
+    if (next >= 0 && next < wudhuSteps.length) {
+      renderWudhuStep(next);
+    } else if (next >= wudhuSteps.length) {
+      showScreen("video");
+    }
+  }
+
+  /* ==========================================================================
+     PENGATURAN VIDEO YOUTUBE
+     ========================================================================== */
+  function updateYoutubeVideo() {
+    const rawUrl = document.getElementById("ytUrlInput").value.trim();
+    if (!rawUrl) return alert("Masukkan tautan YouTube terlebih dahulu.");
+    let videoId = "";
+    const regExp = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
+    const match = rawUrl.match(regExp);
+    if (match && match[1]) {
+      videoId = match[1];
+      document.getElementById("youtubeFrame").src = `https://www.youtube.com/embed/${videoId}`;
+      alert("Video pembelajaran berhasil diperbarui!");
+    } else {
+      alert("Format URL YouTube tidak valid. Pastikan menyalin link dari YouTube.");
+    }
+  }
+
+  /* ==========================================================================
+     4 GAME EDUKASI INTERAKTIF
+     ========================================================================== */
+  function switchGame(gameNum, btn) {
+    document.querySelectorAll(".game-card-btn").forEach(b => b.classList.remove("active"));
+    if (btn) btn.classList.add("active");
+    const area = document.getElementById("gameArea");
+
+    if (gameNum === 1) renderGame1(area);
+    if (gameNum === 2) renderGame2(area);
+    if (gameNum === 3) renderGame3(area);
+    if (gameNum === 4) renderGame4(area);
+  }
+
+  // GAME 1: Susun Urutan Rukun Wudhu
+  const correctRukunOrder = [
+    "1. Niat di dalam hati",
+    "2. Membasuh seluruh wajah",
+    "3. Membasuh kedua tangan sampai siku",
+    "4. Mengusap sebagian kepala",
+    "5. Membasuh kedua kaki sampai mata kaki",
+    "6. Tertib (berurutan)"
+  ];
+  let poolItems = [];
+  let targetItems = [];
+
+  function renderGame1(area) {
+    poolItems = [...correctRukunOrder].sort(() => Math.random() - 0.5);
+    targetItems = [];
+    drawGame1(area);
+  }
+
+  function drawGame1(area) {
+    area.innerHTML = `
+      <h3>🧩 Game 1: Susun Urutan 6 Rukun Wudhu</h3>
+      <p>Klik kartu rukun wudhu di kotak acak di bawah untuk menyusunnya secara berurutan dari pertama hingga terakhir!</p>
+      <div class="sort-pool">
+        ${poolItems.map((item, i) => `<span class="chip" onclick="pickRukun(${i})">${item}</span>`).join("") || "<span style='color:#64748b'>Semua kartu sudah dipindahkan</span>"}
+      </div>
+      <strong>Susunan Jawabanmu:</strong>
+      <div class="sort-target">
+        ${targetItems.map((item, i) => `<span class="chip" style="background:#ccfbf1" onclick="unpickRukun(${i})">${item} ✖</span>`).join("") || "<span style='color:#0f766e'>Klik kartu di atas untuk mulai menyusun...</span>"}
+      </div>
+      <div style="display:flex;gap:10px;margin-top:12px">
+        <button class="btn-primary" onclick="checkGame1()">Periksa Urutan ✔</button>
+        <button class="btn-secondary" onclick="renderGame1(document.getElementById('gameArea'))">Acak Ulang 🔄</button>
+      </div>
+      <p id="g1Feedback" style="margin-top:12px;font-weight:700"></p>
+    `;
+  }
+
+  function pickRukun(i) {
+    targetItems.push(poolItems[i]);
+    poolItems.splice(i, 1);
+    drawGame1(document.getElementById("gameArea"));
+  }
+
+  function unpickRukun(i) {
+    poolItems.push(targetItems[i]);
+    targetItems.splice(i, 1);
+    drawGame1(document.getElementById("gameArea"));
+  }
+
+  function checkGame1() {
+    const fb = document.getElementById("g1Feedback");
+    if (targetItems.length < 6) {
+      fb.style.color = "var(--gold-accent)";
+      fb.textContent = "⚠️ Susun seluruh 6 rukun wudhu terlebih dahulu!";
+      return;
+    }
+    const isWin = targetItems.every((val, idx) => val === correctRukunOrder[idx]);
+    if (isWin) {
+      fb.style.color = "var(--success)";
+      fb.textContent = "🎉 MasyaAllah Hebat! Urutan 6 rukun wudhumu 100% benar dan tertib!";
+    } else {
+      fb.style.color = "var(--danger)";
+      fb.textContent = "❌ Urutan masih belum tepat. Klik kartu di kotak hijau untuk mengembalikannya dan perbaiki urutannya.";
+    }
+  }
+
+  // GAME 2: Pilih Gambar Gerakan Wudhu yang Benar
+  const picQuestions = [
+    {
+      q: "Manakah gambar yang menunjukkan gerakan membasuh kedua tangan sampai siku?",
+      options: [
+        { label: "Membasuh Wajah", icon: "😊💧", correct: false },
+        { label: "Membasuh Tangan Sampai Siku", icon: "💪💦", correct: true },
+        { label: "Membasuh Kaki", icon: "🦶💧", correct: false },
+        { label: "Mengusap Telinga", icon: "👂💧", correct: false }
+      ]
+    },
+    {
+      q: "Manakah gerakan yang termasuk RUKUN wudhu setelah membasuh kedua tangan sampai siku?",
+      options: [
+        { label: "Berkumur-kumur", icon: "👄💧", correct: false },
+        { label: "Membersihkan Hidung", icon: "👃💧", correct: false },
+        { label: "Mengusap Sebagian Kepala", icon: "🧑💦", correct: true },
+        { label: "Membasuh Telapak Tangan", icon: "👐💧", correct: false }
+      ]
+    },
+    {
+      q: "Manakah gerakan penutup rangkaian wudhu setelah seluruh anggota dibasuh tertib?",
+      options: [
+        { label: "Berdoa Setelah Wudhu", icon: "🤲✨", correct: true },
+        { label: "Istinsyaq (Hidung)", icon: "👃💧", correct: false },
+        { label: "Membasuh Kaki", icon: "🦶💧", correct: false },
+        { label: "Membaca Basmalah", icon: "📿💧", correct: false }
+      ]
+    }
+  ];
+  let g2Idx = 0;
+
+  function renderGame2(area) {
+    const item = picQuestions[g2Idx];
+    area.innerHTML = `
+      <h3>🖼️ Game 2: Pilih Gambar Gerakan Wudhu yang Benar (${g2Idx + 1}/${picQuestions.length})</h3>
+      <p style="font-weight:700;margin-top:8px">${item.q}</p>
+      <div class="pic-grid">
+        ${item.options.map((opt, idx) => `
+          <div class="pic-option" onclick="checkGame2(${idx})">
+            <div style="font-size:2.8rem;margin-bottom:8px">${opt.icon}</div>
+            <div style="font-weight:700">${opt.label}</div>
+          </div>
+        `).join("")}
+      </div>
+      <p id="g2Feedback" style="font-weight:700;margin-top:10px"></p>
+    `;
+  }
+
+  function checkGame2(idx) {
+    const item = picQuestions[g2Idx];
+    const fb = document.getElementById("g2Feedback");
+    if (item.options[idx].correct) {
+      fb.style.color = "var(--success)";
+      fb.textContent = "✅ Benar sekali! Pilihan gambarmu tepat.";
+      setTimeout(() => {
+        g2Idx = (g2Idx + 1) % picQuestions.length;
+        renderGame2(document.getElementById("gameArea"));
+      }, 1100);
+    } else {
+      fb.style.color = "var(--danger)";
+      fb.textContent = "❌ Kurang tepat, coba pilih gambar gerakan yang sesuai!";
+    }
+  }
+
+  // GAME 3: Tebak Batal Wudhu atau Tidak
+  const batalCases = [
+    { text: "Ahmad buang angin (kentut) saat menunggu iqamah di masjid.", batal: true, reason: "Keluarnya sesuatu dari dubur membatalkan wudhu." },
+    { text: "Fatimah makan roti dan minum air putih setelah berwudhu.", batal: false, reason: "Makan dan minum makanan halal tidak membatalkan wudhu (cukup berkumur sebelum shalat)." },
+    { text: "Rizki tertidur pulas sambil berbaring di teras masjid.", batal: true, reason: "Tidur nyenyak sambil berbaring menghilangkan kesadaran sehingga membatalkan wudhu." },
+    { text: "Aisyah menangis terharu saat mendengarkan lantunan ayat suci Al-Qur'an.", batal: false, reason: "Air mata yang keluar tidak membatalkan wudhu." },
+    { text: "Budi menyentuh kemaluannya dengan telapak tangan bagian dalam tanpa penghalang.", batal: true, reason: "Menyentuh kemaluan langsung dengan telapak tangan membatalkan wudhu." }
+  ];
+  let g3Idx = 0;
+
+  function renderGame3(area) {
+    const c = batalCases[g3Idx];
+    area.innerHTML = `
+      <h3>⚖️ Game 3: Tebak Perbuatan — Batal Wudhu atau Tidak? (${g3Idx + 1}/${batalCases.length})</h3>
+      <div style="background:#f0f9ff;padding:18px;border-radius:12px;margin:12px 0;font-size:1.05rem;font-weight:700">
+        "${c.text}"
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-primary" style="background:var(--danger)" onclick="checkGame3(true)">🚫 Membatalkan Wudhu</button>
+        <button class="btn-primary" style="background:var(--success)" onclick="checkGame3(false)">✅ Tidak Membatalkan</button>
+      </div>
+      <p id="g3Feedback" style="margin-top:12px;font-weight:700"></p>
+    `;
+  }
+
+  function checkGame3(userAnswer) {
+    const c = batalCases[g3Idx];
+    const fb = document.getElementById("g3Feedback");
+    if (userAnswer === c.batal) {
+      fb.style.color = "var(--success)";
+      fb.textContent = "✅ Tepat! " + c.reason;
+      setTimeout(() => {
+        g3Idx = (g3Idx + 1) % batalCases.length;
+        renderGame3(document.getElementById("gameArea"));
+      }, 1600);
+    } else {
+      fb.style.color = "var(--danger)";
+      fb.textContent = "❌ Kurang tepat. Ingat kembali syarat dan pembatal wudhu!";
+    }
+  }
+
+  // GAME 4: Benar atau Salah
+  const tfStatements = [
+    { stmt: "Membaca basmalah di awal wudhu hukumnya adalah rukun wudhu.", ans: false, exp: "Salah. Membaca basmalah hukumnya sunnah muakkadah, bukan rukun." },
+    { stmt: "Siku dan mata kaki wajib ikut terbasuh saat berwudhu.", ans: true, exp: "Benar! Keduanya merupakan batas akhir yang wajib terbasuh pada rukun tangan dan kaki." },
+    { stmt: "Jika seseorang lupa mengusap kedua telinga, maka wudhunya tetap sah.", ans: true, exp: "Benar! Mengusap telinga adalah sunnah wudhu, sehingga tidak membatalkan keabsahan wudhu." },
+    { stmt: "Boleh berwudhu menggunakan air kopi atau air teh yang masih bersih.", ans: false, exp: "Salah. Wudhu wajib menggunakan air mutlak (suci dan menyucikan), bukan air yang sudah berubah sifatnya." }
+  ];
+  let g4Idx = 0;
+
+  function renderGame4(area) {
+    const item = tfStatements[g4Idx];
+    area.innerHTML = `
+      <h3>🎯 Game 4: Pernyataan Benar atau Salah (${g4Idx + 1}/${tfStatements.length})</h3>
+      <div style="background:var(--soft-green-bg);padding:18px;border-radius:12px;margin:12px 0;font-size:1.05rem;font-weight:700">
+        "${item.stmt}"
+      </div>
+      <div style="display:flex;gap:12px">
+        <button class="btn-primary" onclick="checkGame4(true)">⭕ BENAR</button>
+        <button class="btn-secondary" onclick="checkGame4(false)">❌ SALAH</button>
+      </div>
+      <p id="g4Feedback" style="margin-top:12px;font-weight:700"></p>
+    `;
+  }
+
+  function checkGame4(userAns) {
+    const item = tfStatements[g4Idx];
+    const fb = document.getElementById("g4Feedback");
+    if (userAns === item.ans) {
+      fb.style.color = "var(--success)";
+      fb.textContent = "✅ Hebat! " + item.exp;
+      setTimeout(() => {
+        g4Idx = (g4Idx + 1) % tfStatements.length;
+        renderGame4(document.getElementById("gameArea"));
+      }, 1700);
+    } else {
+      fb.style.color = "var(--danger)";
+      fb.textContent = "❌ Belum tepat. " + item.exp;
+    }
+  }
+
+  /* ==========================================================================
+     KUIS EVALUASI (10 SOAL + PEMBAHASAN + KIRIM KE GOOGLE SPREADSHEET)
+     ========================================================================== */
+  const quizQuestions = [
+    {
+      q: "1. Secara bahasa, kata wudhu berasal dari kata 'al-wadha'ah' yang memiliki arti ....",
+      options: ["Bersih dan bercahaya", "Menahan diri", "Doa dan harapan", "Menyucikan hati"],
+      answer: 0,
+      explanation: "Al-wadha'ah secara bahasa berarti bersih, indah, dan bercahaya."
+    },
+    {
+      q: "2. Perintah wajib berwudhu ketika hendak melaksanakan salat tercantum dalam Al-Qur'an surah ....",
+      options: ["QS. Al-Baqarah ayat 183", "QS. Al-Ma'idah ayat 6", "QS. An-Nisa ayat 43", "QS. Al-Ikhlas ayat 1"],
+      answer: 1,
+      explanation: "QS. Al-Ma'idah [5]: 6 menjelaskan secara rinci perintah dan anggota tubuh yang wajib dibasuh/diusap saat wudhu."
+    },
+    {
+      q: "3. Jenis air yang sah digunakan untuk berwudhu menurut hukum Fiqih adalah ....",
+      options: ["Air musta'mal", "Air kelapa murni", "Air mutlak (suci menyucikan)", "Air yang terkena najis"],
+      answer: 2,
+      explanation: "Syarat sah wudhu adalah menggunakan air mutlak (air hujan, sumur, sungai, laut, mata air, salju, embun) yang suci dan menyucikan."
+    },
+    {
+      q: "4. Berikut ini yang termasuk RUKUN wudhu adalah ....",
+      options: ["Membaca basmalah", "Berkumur-kumur 3 kali", "Mengusap kedua telinga", "Membasuh kedua tangan sampai siku"],
+      answer: 3,
+      explanation: "Membasuh kedua tangan sampai siku adalah rukun wudhu ke-3, sedangkan basmalah, berkumur, dan mengusap telinga adalah sunnah."
+    },
+    {
+      q: "5. Niat wudhu di dalam hati wajib dilakukan bersamaan pada saat ....",
+      options: ["Membasuh telapak tangan", "Membasuh wajah pertama kali", "Berkumur-kumur", "Membasuh kedua kaki"],
+      answer: 1,
+      explanation: "Menurut ketentuan Fiqih (Mazhab Syafi'i), niat wudhu dilaksanakan bersamaan dengan basuhan pertama pada wajah."
+    },
+    {
+      q: "6. Hasan berwudhu dengan mendahulukan membasuh kaki sebelum membasuh wajah. Hukum wudhu Hasan adalah ....",
+      options: ["Sah tetapi makruh", "Sah dan mendapat pahala", "Tidak sah karena tidak tertib", "Sah jika diulang doanya"],
+      answer: 2,
+      explanation: "Tertib (berurutan) adalah salah satu dari 6 rukun wudhu. Jika urutannya dibalik, wudhu tidak sah."
+    },
+    {
+      q: "7. Amalan menghirup sedikit air ke dalam lubang hidung saat berwudhu disebut istilah ....",
+      options: ["Istinsyaq", "Madhmadhah", "Muwalat", "Tamyiz"],
+      answer: 0,
+      explanation: "Istinsyaq adalah menghirup air ke hidung, sedangkan mengeluarkannya kembali disebut istintsar."
+    },
+    {
+      q: "8. Perhatikan pernyataan berikut: (1) Kentut, (2) Makan makanan manis, (3) Tidur nyenyak berbaring, (4) Menangis. Hal yang membatalkan wudhu ditunjukkan nomor ....",
+      options: ["(1) dan (2)", "(1) dan (3)", "(2) dan (4)", "(3) dan (4)"],
+      answer: 1,
+      explanation: "Kentut (keluar sesuatu dari dubur) dan tidur nyenyak berbaring (hilang kesadaran) membatalkan wudhu."
+    },
+    {
+      q: "9. Menurut Mazhab Syafi'i, bersentuhan kulit antara laki-laki dan perempuan dewasa yang bukan mahram tanpa penghalang hukumnya ....",
+      options: ["Membatalkan wudhu", "Tidak membatalkan wudhu", "Makruh saja", "Sunnah mengulang wudhu"],
+      answer: 0,
+      explanation: "Dalam Mazhab Syafi'i, bersentuhan kulit lawan jenis non-mahram tanpa penghalang langsung membatalkan wudhu."
+    },
+    {
+      q: "10. Apabila seorang siswi memakai cat kuku (kuteks) yang kedap air dan menghalangi air mengenai kuku saat berwudhu, maka wudhunya ....",
+      options: ["Tetap sah asalkan niatnya ikhlas", "Tidak sah karena air tidak sampai ke kulit/kuku", "Sah jika dibasuh 3 kali", "Makruh tetapi salatnya sah"],
+      answer: 1,
+      explanation: "Salah satu syarat sah wudhu adalah tidak ada penghalang (mani') yang mencegah air sampai ke anggota wudhu."
+    }
+  ];
+
+  let qIndex = 0;
+  let scoreCount = 0;
+  let studentAnswersLog = [];
+
+  function startQuiz() {
+    const name = document.getElementById("studentName").value.trim();
+    if (!name) {
+      alert("Silakan isi Nama Lengkap kamu terlebih dahulu sebelum memulai kuis!");
+      return;
+    }
+    qIndex = 0;
+    scoreCount = 0;
+    studentAnswersLog = [];
+    document.getElementById("quizStartBox").style.display = "none";
+    document.getElementById("quizResultBox").style.display = "none";
+    document.getElementById("quizPlayBox").style.display = "block";
+    renderQuizQuestion();
+  }
+
+  function renderQuizQuestion() {
+    const item = quizQuestions[qIndex];
+    document.getElementById("quizProgress").textContent = `Soal ${qIndex + 1} dari ${quizQuestions.length}`;
+    document.getElementById("quizLiveScore").textContent = `Skor Sementara: ${scoreCount * 10}`;
+    document.getElementById("quizQuestionText").textContent = item.q;
+    document.getElementById("quizFeedback").style.display = "none";
+    document.getElementById("nextQuizBtn").style.display = "none";
+
+    const letters = ["A", "B", "C", "D"];
+    const optsHtml = item.options.map((opt, idx) =>
+      `<button class="quiz-option" id="qopt-${idx}" onclick="selectQuizOption(${idx})"><strong>${letters[idx]}.</strong> ${opt}</button>`
+    ).join("");
+    document.getElementById("quizOptionsContainer").innerHTML = optsHtml;
+  }
+
+  function selectQuizOption(selectedIdx) {
+    const item = quizQuestions[qIndex];
+    const buttons = document.querySelectorAll(".quiz-option");
+    buttons.forEach(btn => btn.disabled = true);
+
+    const isCorrect = selectedIdx === item.answer;
+    if (isCorrect) {
+      scoreCount++;
+      document.getElementById(`qopt-${selectedIdx}`).classList.add("correct");
+    } else {
+      document.getElementById(`qopt-${selectedIdx}`).classList.add("wrong");
+      document.getElementById(`qopt-${item.answer}`).classList.add("correct");
+    }
+
+    const letters = ["A", "B", "C", "D"];
+    studentAnswersLog.push(`S${qIndex + 1}:${letters[selectedIdx]}(${isCorrect ? 'B' : 'S'})`);
+
+    const fb = document.getElementById("quizFeedback");
+    fb.style.display = "block";
+    fb.style.background = isCorrect ? "#dcfce7" : "#fee2e2";
+    fb.style.color = isCorrect ? "#14532d" : "#7f1d1d";
+    fb.innerHTML = `<strong>${isCorrect ? "✅ Jawaban Benar!" : "❌ Jawaban Kurang Tepat."}</strong><br>${item.explanation}`;
+
+    document.getElementById("quizLiveScore").textContent = `Skor Sementara: ${scoreCount * 10}`;
+    const nextBtn = document.getElementById("nextQuizBtn");
+    nextBtn.style.display = "inline-flex";
+    nextBtn.textContent = qIndex === quizQuestions.length - 1 ? "Lihat Nilai Akhir 🏆" : "Soal Berikutnya ➡";
+  }
+
+  function nextQuizQuestion() {
+    qIndex++;
+    if (qIndex < quizQuestions.length) {
+      renderQuizQuestion();
+    } else {
+      finishQuiz();
+    }
+  }
+
+  function finishQuiz() {
+    document.getElementById("quizPlayBox").style.display = "none";
+    document.getElementById("quizResultBox").style.display = "block";
+
+    const name = document.getElementById("studentName").value.trim();
+    const kelas = document.getElementById("studentClass").value.trim();
+    const finalScore = Math.round((scoreCount / quizQuestions.length) * 100);
+
+    document.getElementById("resultStudentInfo").textContent = `Nama: ${name} | Kelas: ${kelas} | Benar: ${scoreCount} dari ${quizQuestions.length} soal`;
+    document.getElementById("finalScoreNumber").textContent = finalScore;
+
+    let predikat = "";
+    if (finalScore >= 90) predikat = "🌟 Mumtaz (Sangat Baik)! Pemahamanmu tentang wudhu luar biasa!";
+    else if (finalScore >= 75) predikat = "👍 Jayyid Jiddan (Baik)! Sudah melampaui KKM, terus pertahankan!";
+    else predikat = "💪 Perlu Mengulang Materi. Yuk pelajari lagi bagian rukun & pembatal wudhu, lalu ulangi kuis!";
+    document.getElementById("scorePredicate").textContent = predikat;
+
+    sendDataToGoogleSheets({
+      jenis: "KUIS_EVALUASI",
+      nama: name,
+      kelas: kelas,
+      skor: finalScore,
+      benar: scoreCount,
+      rekapJawaban: studentAnswersLog.join(", "),
+      refleksi: "-"
+    });
+  }
+
+  function resetQuiz() {
+    document.getElementById("quizResultBox").style.display = "none";
+    document.getElementById("quizStartBox").style.display = "block";
+  }
+
+  /* ==========================================================================
+     REFLEKSI & INTEGRASI GOOGLE SPREADSHEET (APPS SCRIPT)
+     ========================================================================== */
+  function saveReflection() {
+    const name = document.getElementById("studentName").value.trim() || "Siswa Tanpa Nama";
+    const kelas = document.getElementById("studentClass").value.trim() || "VII MTs";
+    const r1 = document.getElementById("ref1").value.trim();
+    const r2 = document.getElementById("ref2").value.trim();
+    const r3 = document.getElementById("ref3").value.trim();
+
+    if (!r1 || !r2) {
+      alert("Mohon isi pertanyaan refleksi nomor 1 dan 2 terlebih dahulu.");
+      return;
+    }
+
+    const gabungRefleksi = `1) Paham: ${r1} | 2) Alasan Wudhu: ${r2} | 3) Belum Paham: ${r3 || 'Tidak ada'}`;
+    document.getElementById("refStatus").textContent = "✅ Refleksi tersimpan!";
+
+    sendDataToGoogleSheets({
+      jenis: "REFLEKSI_BELAJAR",
+      nama: name,
+      kelas: kelas,
+      skor: "-",
+      benar: "-",
+      rekapJawaban: "-",
+      refleksi: gabungRefleksi
+    });
+  }
+
+  function sendDataToGoogleSheets(payload) {
+    const statusEl = document.getElementById("sheetsSyncStatus");
+    if (!CONFIG.APPS_SCRIPT_URL || CONFIG.APPS_SCRIPT_URL.includes("PASTE_URL")) {
+      if (statusEl) {
+        statusEl.innerHTML = "ℹ️ <em>Mode Offline: URL Google Apps Script belum dipasang oleh guru. Nilai ditampilkan di layar.</em>";
+      }
+      return;
+    }
+
+    if (statusEl) statusEl.textContent = "⏳ Mengirim nilai ke rekap Google Spreadsheet guru...";
+
+    fetch(CONFIG.APPS_SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    })
+    .then(() => {
+      if (statusEl) {
+        statusEl.innerHTML = "✅ <strong>Nilai dan rekap jawaban berhasil dikirim ke Google Spreadsheet Guru!</strong>";
+      }
+    })
+    .catch(() => {
+      if (statusEl) {
+        statusEl.innerHTML = "⚠️ Gagal terhubung ke server spreadsheet. Periksa koneksi internet Anda.";
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
